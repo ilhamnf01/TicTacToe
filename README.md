@@ -1,2 +1,2 @@
 # Aplikasi Game TicTacToe
-Belajar JavaScript dengan membuat aplikasi permainan TicTacToegit config
+Belajar JavaScript dengan membuat aplikasi permainan TicTacToe
